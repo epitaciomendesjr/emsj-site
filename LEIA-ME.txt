@@ -1,18 +1,1 @@
-EMSJ ADVOCACIA — PACOTE DE PRODUÇÃO
-
-Publicar TODO o conteúdo desta pasta na raiz da hospedagem do domínio emsj.adv.br.
-
-Estrutura:
-- index.html
-- privacidade.html
-- robots.txt
-- sitemap.xml
-- assets/
-- artigos/
-
-Atenção:
-1. Mantenha exatamente os nomes das pastas assets e artigos.
-2. Não publique o antigo arquivo/logomarca que contenha a denominação visual “EMSJ Advogados”.
-3. O site usa a denominação pública “EMSJ Advocacia” e identifica Epitácio Mendes Silva Junior — OAB/AL 24.186.
-4. Após a publicação, teste em celular e computador: WhatsApp, e-mail, Instagram, mapa, formulário, três artigos, política de privacidade e favicon.
-5. Envie https://www.emsj.adv.br/sitemap.xml ao Google Search Console quando possível.
+Faça backup do repositório antes do upload. Envie os arquivos diretamente à raiz. Não altere CNAME nem exclua plano-saude.html. Confira endereço e telefone antes de publicar. As seis páginas novas são propostas editoriais baseadas nas áreas existentes. Teste menu, formulário, cookies e WhatsApp após publicação. Nenhuma alteração foi publicada automaticamente.
